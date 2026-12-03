@@ -18,5 +18,7 @@ systems that real people use.
    Nginx · PM2 · Let's Encrypt SSL
 
 🔗 Portfolio: https://john-kenneth-juralbal-portfolio.vercel.app
+
 📋 LinkedIn: linkedin.com/in/john-kenneth-juralbal-3a318b278
+
 📫 kennethjuralbal@gmail.com
